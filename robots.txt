@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shijiejob.cn/sitemap.xml

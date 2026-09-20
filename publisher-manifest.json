@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b66cefebaa9370dd90d28c5c",
+  "owner": "ctbqmqste",
+  "repo": "page-67beadc662dfcbaa4f1545bb",
+  "title": "金龙鱼(CTC)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "67beadc662dfcbaa4f1545bb",
+      "a": "金龙鱼(CTC)",
+      "b": "稳定全球clash加速器",
+      "entity": "金龙鱼(CTC)",
+      "brand": "金龙鱼(CTC)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "15926d7f830f32ca0494b74bf375e822ec7e6683e472c9539771164af9fed4bb",
+      "content": {
+        "primary_entity": "金龙鱼(CTC)",
+        "keyword1": "金龙鱼(CTC)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要稳定访问全球网络资源的用户，提供多平台订阅配置与节点选择。基础版每月100GB流量可满足日常浏览，旗舰版每月300GB流量并带IPLC专线，适合游戏与流媒体；团队版每月1000GB流量，支持20台设备同时在线。按年付可享优惠价，订阅导入后按客户端文档完成配置。",
+          "AI_HERO_SUBTITLE": "多设备稳定访问全球网络",
+          "AI_HERO_INTRO": "金龙鱼(CTC)提供按月或按年订阅的全球网络加速服务，覆盖基础到团队版三档套餐。用户可依据设备数量、每月流量需求和线路偏好选择合适方案，再按对应客户端的订阅导入步骤完成设置。",
+          "AI_VISUAL_TITLE": "一键订阅，畅连全球",
+          "AI_HIGHLIGHT_1": "三档套餐灵活选",
+          "AI_HIGHLIGHT_2": "IPLC专线游戏加速",
+          "AI_HIGHLIGHT_3": "多设备同时在线",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和订阅周期出发，快速匹配合适版本。",
+          "AI_FEATURE_TITLE_1": "按设备选版本",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版支持5台设备，团队版支持20台设备同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量定档位",
+          "AI_FEATURE_TEXT_2": "每月100GB适合日常浏览，300GB满足流媒体与游戏加速，1000GB适配团队高带宽使用。",
+          "AI_FEATURE_TITLE_3": "年付更划算",
+          "AI_FEATURE_TEXT_3": "基础版年付150元，旗舰版年付350元，团队版年付850元，比按月订阅更节省。",
+          "AI_CLIENTS_TITLE": "客户端选择建议",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，并按订阅导入流程配置节点。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "根据设备数量与每月流量需求选择套餐，旗舰版带IPLC专线适合游戏与流媒体，团队版支持20台设备。",
+          "AI_GUIDE_TITLE": "订阅配置三步走",
+          "AI_GUIDE_INTRO": "先选套餐，再确认设备适配，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "按设备数量与每月流量需求，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TEXT_2": "确认所用设备系统是否在对应客户端支持范围内，并了解同时在线设备数限制。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "在客户端中按文档导入订阅地址，更新节点后即可开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐，稳定加速",
+          "AI_CLOSING_TEXT": "根据设备数和流量需求选定版本，按客户端文档导入订阅即可开始使用。",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 3 台设备轻量使用，每月 100GB 流量基本覆盖日常浏览与基础流媒体。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备同时在线，每月 300GB 流量，并针对游戏加速做了 IPLC 专线优化。",
+          "AI_FAQ_ANSWER_3": "按年付比按月支付更划算，例如基础版按年付 150 元，旗舰版按年付 350 元，团队版按年付 850 元。",
+          "AI_FAQ_ANSWER_4": "在对应客户端中新建订阅配置，粘贴订阅地址并更新节点列表，保存后即可选择节点开始使用。",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，并提供企业定制路由与专属客户经理服务，适合多人协作场景。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些设备和使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版在游戏加速方面有什么不同？",
+          "AI_FAQ_QUESTION_3": "按年付和按月付价格差距大吗？",
+          "AI_FAQ_QUESTION_4": "如何在客户端中导入订阅？",
+          "AI_FAQ_QUESTION_5": "团队版支持多少台设备同时在线？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "shijiejob.cn",
+    "host": "shijiejob.cn"
+  },
+  "file_hashes": {
+    "index.html": "f761e5f20bd785261c50d32b348b0f63d47bc9d91f44263effdfc5c36677bdeb",
+    "sitemap.xml": "9b1db15c3bdf42f18efde4408b8b6f3813a950fac507c10912e7397a81321768",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b2fc39858884c94aab78a1df5afa9b115871fd3cae9a3e7658798f22b19d0870",
+    "robots.txt": "8223972f7471740e9e139eddfe2886eefcbbdd66997d19b1e1b50e03dd45cf0a",
+    "411f6530bb040813d7343b915e0a3905.txt": "5ab6ce140620644db47b1564465a89873cb53de856413ea4d2cbc61ecf4af62d"
+  },
+  "revision": "e6ea671275081c164007fa3d226cc1b9969c9f3ea7ff4e87f831acbe440be880"
+}
